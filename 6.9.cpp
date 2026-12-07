@@ -19,4 +19,4 @@ int main()
                     break;
                 cout << "Ошибка\n";
             }
-        }
+        }   
