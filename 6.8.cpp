@@ -23,7 +23,6 @@
 //        }
 //    }
 //
-//    // --- Переоценка: скидка от исходной цены ---
 //    double totalOld = 0.0;
 //    double totalNew = 0.0;
 //
@@ -37,7 +36,7 @@
 //        else
 //            discount[i] = 10;
 //
-//        newPrice[i] = p - p * discount[i] / 100.0;   // дробная часть сохраняется
+//        newPrice[i] = p - p * discount[i] / 100.0;
 //
 //        totalOld += p;
 //        totalNew += newPrice[i];
